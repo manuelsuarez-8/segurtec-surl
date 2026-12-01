@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Marca SEGURTEC.SURL.</title>
+  <desc id="desc">Monograma ST en rojo y negro.</desc>
+  <rect width="256" height="256" rx="24" fill="#070707"/>
+  <rect x="18" y="18" width="220" height="220" rx="12" fill="#e30613"/>
+  <rect x="34" y="34" width="188" height="188" rx="8" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+  <text x="128" y="146" fill="#fff" font-family="Arial, sans-serif" font-size="78" font-weight="700" text-anchor="middle">ST</text>
+</svg>
