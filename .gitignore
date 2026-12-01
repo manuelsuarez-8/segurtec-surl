@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+
+# Salidas generadas por los builds
+styles.css
+dist/
+
+# Archivos locales y del sistema
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+npm-debug.log*
