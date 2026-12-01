@@ -1,0 +1,17 @@
+{
+  "name": "segurtec-surl-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio corporativo de SEGURTEC.SURL.",
+  "scripts": {
+    "build": "tailwindcss -i ./src/tailwind.css -o ./styles.css --minify",
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}
